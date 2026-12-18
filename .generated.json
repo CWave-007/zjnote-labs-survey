@@ -1,0 +1,153 @@
+{
+ "note": "由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。",
+ "schema_version": 2,
+ "sha_semantics": "dst_sha256 = 子仓产物哈希（唯一权威，消费方按它复算）；src_sha256 = 主仓源文件当次内容哈希（仅 source/data/vendored）；sha256 为 dst_sha256 的兼容别名（旧消费方仍可读）。",
+ "repo": "labs-survey",
+ "package": "labs_survey",
+ "version": "1.54.0",
+ "source_commit": "26403b5f3e57172ad99125b43109e73fab1b7ef5",
+ "source_dirty": false,
+ "deps": [
+  "core",
+  "llm",
+  "taxonomy"
+ ],
+ "actual_deps": [
+  "core",
+  "llm",
+  "taxonomy"
+ ],
+ "allow_upward": [],
+ "patches": [],
+ "files": [
+  {
+   "dst": "src/labs_survey/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "28510ab0293081577fe4e37048b0162f414fa38cb0e2deed98e01bb56d2944f7",
+   "sha256": "28510ab0293081577fe4e37048b0162f414fa38cb0e2deed98e01bb56d2944f7"
+  },
+  {
+   "dst": "src/labs_survey/__main__.py",
+   "kind": "generated",
+   "dst_sha256": "6250d3e5903a5cdc0221e3af80f0394bb2ad491dbebd624c82bec479da4bc9d8",
+   "sha256": "6250d3e5903a5cdc0221e3af80f0394bb2ad491dbebd624c82bec479da4bc9d8"
+  },
+  {
+   "dst": "src/labs_survey/archive.py",
+   "kind": "source",
+   "src": "zjnote/survey/archive.py",
+   "src_sha256": "cb403360892b8726b83ffef57bd452d7e6d1a683149fafa304a7f0d22ef511b0",
+   "dst_sha256": "469d4d8c837d361a4ce209d95892c748cc005f1180d3836c0b70b9b59ba96d52",
+   "sha256": "469d4d8c837d361a4ce209d95892c748cc005f1180d3836c0b70b9b59ba96d52",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/batch.py",
+   "kind": "source",
+   "src": "zjnote/survey/batch.py",
+   "src_sha256": "f392fcd6a8c3758eec3e38b63ab2d01ef555e0ca9b75e5dd4e5917381ac0fbc2",
+   "dst_sha256": "fe820553e0de4ce0d206184e92cac8bcafe59623cae0d47ad0bdd67b29a0ae00",
+   "sha256": "fe820553e0de4ce0d206184e92cac8bcafe59623cae0d47ad0bdd67b29a0ae00",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/classify.py",
+   "kind": "source",
+   "src": "zjnote/ingest/classify.py",
+   "src_sha256": "2eb4e86126029c1c99e3671bddef165feadd05a3bbfd921bd45dd49ef0fca392",
+   "dst_sha256": "eaa3e3b63b62868c2636fdfe2df8ff5fbe69a14d1fe57cdc887e1dfc53732ddc",
+   "sha256": "eaa3e3b63b62868c2636fdfe2df8ff5fbe69a14d1fe57cdc887e1dfc53732ddc",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/collect.py",
+   "kind": "source",
+   "src": "zjnote/collect.py",
+   "src_sha256": "f24512b782c9c732093ab3503a86751b8ca68b447344f4da40415c4f53976c41",
+   "dst_sha256": "a707bb6240b71783725169a11065bc0a393200d22493284144aca7c22b47c50f",
+   "sha256": "a707bb6240b71783725169a11065bc0a393200d22493284144aca7c22b47c50f",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/compare.py",
+   "kind": "source",
+   "src": "zjnote/survey/compare.py",
+   "src_sha256": "7fecb1437e86c48203bc9a6eda2c3793a45aedb833ce42eadd0f8f9922ce1325",
+   "dst_sha256": "38766aaea844762fb30096a6da5073f5457b4e40768ccfe2f97084e364d51faa",
+   "sha256": "38766aaea844762fb30096a6da5073f5457b4e40768ccfe2f97084e364d51faa",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/compile.py",
+   "kind": "source",
+   "src": "zjnote/survey/compile.py",
+   "src_sha256": "25fe74365c7457ff274d30bb72faa78ae98c15568fb4e04bf7d2a3e537feebc2",
+   "dst_sha256": "5f1ca43a609076f58861e19cdad790334454c933d40cc95093501cc8ec426918",
+   "sha256": "5f1ca43a609076f58861e19cdad790334454c933d40cc95093501cc8ec426918",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/legacy.py",
+   "kind": "source",
+   "src": "zjnote/survey/legacy.py",
+   "src_sha256": "56b4bb6fc02a3175766d03c4e054aa4dafe51df2e59945cd11321fb7c7dad280",
+   "dst_sha256": "68ea008fcb3c457ec38f88743e94599571a0d576b7dc727f676280aea972b65d",
+   "sha256": "68ea008fcb3c457ec38f88743e94599571a0d576b7dc727f676280aea972b65d",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/merge.py",
+   "kind": "source",
+   "src": "zjnote/survey/merge.py",
+   "src_sha256": "1fe5769483849f2577052ceac64c4c062a84b751c88784d2ac2a1567a40e88d1",
+   "dst_sha256": "073d5f6101aa9afc51e63447b024e273fa98a3664fed958a8de4f070af12aa20",
+   "sha256": "073d5f6101aa9afc51e63447b024e273fa98a3664fed958a8de4f070af12aa20",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/outline.py",
+   "kind": "source",
+   "src": "zjnote/survey/outline.py",
+   "src_sha256": "a7da350317979e8db8cda08842029f20c820f889f4577f302523fc0e5a91ef36",
+   "dst_sha256": "d589031d32f792dc11f8d414de75f652ee8c48651a89bf4d1c5fba4ba2e4335e",
+   "sha256": "d589031d32f792dc11f8d414de75f652ee8c48651a89bf4d1c5fba4ba2e4335e",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/outline_store.py",
+   "kind": "source",
+   "src": "zjnote/survey/outline_store.py",
+   "src_sha256": "87c3d14a80b8288e2eb456e2c3a6b9d33b6e599e4e15ba4d62fdf6a0565f7f6a",
+   "dst_sha256": "7462bcd87e9685bb50ec4c79a586cf657d68edfd0ac9c6b42a22bb997bb68274",
+   "sha256": "7462bcd87e9685bb50ec4c79a586cf657d68edfd0ac9c6b42a22bb997bb68274",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/runs.py",
+   "kind": "source",
+   "src": "zjnote/survey/runs.py",
+   "src_sha256": "f9160ec33d017de6ac123778c7eaaad70a1b49eff957a7922caed64272c1066d",
+   "dst_sha256": "7f054bef4715b7ae65782b065fc887182e76368f954765c9f215f51789ad03ad",
+   "sha256": "7f054bef4715b7ae65782b065fc887182e76368f954765c9f215f51789ad03ad",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/slices.py",
+   "kind": "source",
+   "src": "zjnote/survey/slices.py",
+   "src_sha256": "29773888d9b7d67d55e475f026a7a5d48beb0f7e25856a9c9e8e703defa647e2",
+   "dst_sha256": "66c86d8559dc01cb7949839f88754d681fa8b7b97b43b4b9ddac540bc4fe90ab",
+   "sha256": "66c86d8559dc01cb7949839f88754d681fa8b7b97b43b4b9ddac540bc4fe90ab",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_survey/triggers.py",
+   "kind": "source",
+   "src": "zjnote/survey/triggers.py",
+   "src_sha256": "f602e9507046ccae7e5fd1a034d2d83586c597752743d3464ef146e51c9f0d2f",
+   "dst_sha256": "4bd0d05e538ad0d223eab6b21c4ff6c27f3f65cd401fcc2c3ad2fb2ae501996e",
+   "sha256": "4bd0d05e538ad0d223eab6b21c4ff6c27f3f65cd401fcc2c3ad2fb2ae501996e",
+   "rewritten": true
+  }
+ ]
+}
